@@ -1,0 +1,6 @@
+.env
+.env.example
+Dockerfile
+.dockerignore
+composer.json
+composer.lock

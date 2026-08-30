@@ -1,0 +1,8 @@
+node_modules
+dist
+php
+db-init
+.git
+.gitignore
+*.log
+.env

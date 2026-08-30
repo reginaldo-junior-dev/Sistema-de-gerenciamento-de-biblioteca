@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Build
+dist/
+
+# Configuracoes sensiveis
+.env
+php/.env
+
+# Logs
+php/logs/
+*.log
+
+# Uploads
+php/uploads/*
+!php/uploads/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
